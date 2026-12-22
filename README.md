@@ -12,10 +12,7 @@ Ideal para obter coordenadas rapidamente e integrá-las em ERPs, cadastros de cl
 
 ---
 
-## 🖼️ Prévia
-
-<!-- Substitua o link abaixo por um print da sua aplicação -->
-![Preview do GeoPicker](./preview.png)
+**Acesse o site:**  https://rubenbruno89.github.io/GeoPicker/
 
 ---
 
